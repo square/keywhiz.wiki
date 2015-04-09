@@ -6,3 +6,4 @@
     * [Model](http://square.github.io/keywhiz/javadoc-model/)
     * [Server](http://square.github.io/keywhiz/javadoc-server/)
     * [Testing](http://square.github.io/keywhiz/javadoc-testing/)
+* [API docs](https://square.github.io/keywhiz/apidocs)
