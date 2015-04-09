@@ -43,7 +43,7 @@ Upon success, Keywhiz CLI will save cookies so that you should not have to log b
 Note: you should login before running `keywhiz.cli` with any sort of input redirection. 
  
 Adds secret with name `mySecret.key` and assign it to `myGroup`.  Use the contents of `mySecretContents.key` as contents for the secret.  If you'd like to set special permissions or other metadata, you can do so with the json flag like so: 
-`--json '{"owner":"root","group":"someGroup","mode":"0440"}`
+`--json '{"owner":"root","group":"someGroup","mode":"0440"}'`
 
 ####Adding a group
 
