@@ -8,3 +8,4 @@
     * [Testing](http://square.github.io/keywhiz/javadoc-testing/)
 * [API docs](https://square.github.io/keywhiz/apidocs)
 * [CLI](https://github.com/square/keywhiz/wiki/Keywhiz-CLI)
+* [Google Group](https://groups.google.com/forum/#!forum/keywhiz-users)
