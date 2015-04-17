@@ -12,6 +12,6 @@
 * [StackOverflow](https://stackoverflow.com/questions/tagged/keywhiz?sort=active)
 
 **Developing Keywhiz**
-* [Building](https://github.com/square/keywhiz/wiki/Building)
+* [Building](http://square.github.io/keywhiz/#setup)
 * [Contributing](https://github.com/square/keywhiz/wiki/Contributing)
 * [Google Group](https://groups.google.com/forum/#!forum/keywhiz-users)
