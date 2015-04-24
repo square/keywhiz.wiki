@@ -23,7 +23,7 @@ Creates `out/Keywhiz Test CA.crt` and `out/Keywhiz Test CA.key`. For Java, we al
 
 ## Create client certificates
 
-Keywhiz client certificates are expected to have CN=<client name>. There must also be a row in the clients tables to enable the client. For development seed data, some clients are already in the DB:
+Keywhiz client certificates are expected to have a subject with `CN=<client name>`. There must also be a row in the clients tables to enable the client. For development seed data, some clients are already in the DB:
 
 * 'CN=client' has access to some secrets
 * 'CN=noSecretsClient' can authenticate but has no secrets
