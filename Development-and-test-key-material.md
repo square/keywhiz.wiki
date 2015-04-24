@@ -2,9 +2,11 @@
 
 __Development and test key material is NOT meant to be secret. They should NOT be used to protect real secrets.__
 
-Instructions assume openssl and keytool on your PATH. Keytool is installed with the Java JDK (1.8.0+ required for pkcs12). We also make heavy use of [certstrap](https://github.com/square/certstrap).
+This wiki page documents how development and test key material was created. Use **localhost** or **127.0.0.1** and they will work for you (in development or test environments).
 
-Although there are a bunch of formats, these instructions prefer PEM-encoded raw certificates and unencrypted raw keys and PKCS12 keystores and truststores. PKCS12 is widely supported.
+Instructions assume you have openssl and keytool. Keytool is installed with the Java JDK (1.8.0+ required for pkcs12). Heavy use is also made of [certstrap](https://github.com/square/certstrap).
+
+Although there are many formats, these instructions prefer PEM-encoded raw certificates, unencrypted raw keys, and PKCS12 keystores/truststores. PKCS12 is widely supported.
 
 ## Generate a new CA
 
