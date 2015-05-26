@@ -58,3 +58,11 @@ Assuming keywhiz-server has been packaged with `mvn package`, the following comm
 ```bash
 ~ java -jar server/target/keywhiz-server-*-SNAPSHOT-shaded.jar gen-aes
 ```
+
+## Key used to encrypt cookie content
+
+The following will generate a file to be used for `cookieKey` in the Keywhiz server configuration. It takes 32 random bytes and encodes them using base64.
+
+```bash
+~ head -c 32 /dev/urandom | base64 > cookiekey.base64
+```
