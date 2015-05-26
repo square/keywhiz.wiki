@@ -10,6 +10,7 @@
 * [API docs](https://square.github.io/keywhiz/apidocs)
 * [CLI](https://github.com/square/keywhiz/wiki/Keywhiz-CLI)
 * [StackOverflow](https://stackoverflow.com/questions/tagged/keywhiz?sort=active)
+* [Generation of key material](https://github.com/square/keywhiz/wiki/Development-and-test-key-material)
 
 **Developing Keywhiz**
 * [Building](http://square.github.io/keywhiz/#setup)
