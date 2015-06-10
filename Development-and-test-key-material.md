@@ -14,11 +14,11 @@ Although there are many formats, these instructions prefer PEM-encoded raw certi
 ~ ./certstrap init --key-bits 2048 --years 30 --common-name "Keywhiz Test CA"
 ```
 
-Creates `out/Keywhiz Test CA.crt` and `out/Keywhiz Test CA.key`. For Java, we also want a truststore file (`out/Keywhiz Test CA.p12`):
+Creates `out/Keywhiz_Test_CA.crt` and `out/Keywhiz_Test_CA.key`. For Java, we also want a truststore file (`out/Keywhiz_Test_CA.p12`):
 
 ```bash
-~ keytool -import -file out/Keywhiz\ Test\ CA.crt -alias ca -storetype pkcs12 -storepass ponies -keystore out/Keywhiz\ Test\ CA.p12
-~ cp out/Keywhiz\ Test\ CA.p12 dev_and_test_truststore.p12
+~ keytool -import -file out/Keywhiz_Test_CA.crt -alias ca -storetype pkcs12 -storepass ponies -keystore out/Keywhiz_Test_CA.p12
+~ cp out/Keywhiz_Test_CA.p12 dev_and_test_truststore.p12
 ```
 
 ## Create client certificates
