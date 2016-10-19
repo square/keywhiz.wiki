@@ -14,10 +14,10 @@ Although there are many formats, these instructions prefer PEM-encoded raw certi
 ~ ./certstrap init --key-bits 2048 --years 30 --common-name "Keywhiz Test CA"
 ```
 
-Creates `out/Keywhiz_Test_CA.crt` and `out/Keywhiz_Test_CA.key`. For Java, we also want a truststore file (`out/Keywhiz_Test_CA.p12`):
+Creates `out/Keywhiz Test CA.crt` and `out/Keywhiz Test CA.key`. For Java, we also want a truststore file (`out/Keywhiz_Test_CA.p12`):
 
 ```bash
-~ keytool -import -file out/Keywhiz_Test_CA.crt -alias ca -storetype pkcs12 -storepass ponies -keystore out/Keywhiz_Test_CA.p12
+~ keytool -import -file 'out/Keywhiz Test CA.crt' -alias ca -storetype pkcs12 -storepass ponies -keystore out/Keywhiz_Test_CA.p12
 ~ cp out/Keywhiz_Test_CA.p12 dev_and_test_truststore.p12
 ```
 
@@ -47,7 +47,7 @@ The server's certificate should contain a subject alternative name (SAN) entry f
 Certstrap will create `out/localhost.crt` and `out/localhost.key` but we want a keystore for Java. When prompted for a password, we used 'ponies' which is the keystore password in development and test configurations.
 
 ```bash
-~ openssl pkcs12 -aes128 -in out/localhost.crt -inkey out/localhost.key-export -out out/localhost.p12
+~ openssl pkcs12 -export -in out/localhost.crt -inkey out/localhost.key -out out/localhost.p12
 ~ cp out/localhost.p12 dev_and_test_keystore.p12
 ```
 
