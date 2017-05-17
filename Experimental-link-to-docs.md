@@ -1,1 +1,1 @@
-[go here for docs](docs/index.html)
+[go here for docs](https://github.com/square/keywhiz/blob/master/docs/index.html)
