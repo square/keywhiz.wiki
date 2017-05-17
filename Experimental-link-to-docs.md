@@ -1,1 +1,0 @@
-[go here for docs](../blob/master/docs/index.html)
